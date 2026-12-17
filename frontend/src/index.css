@@ -1,0 +1,242 @@
+/* ==========================================================================
+   AURIX DESIGN SYSTEM — Editorial Luxury Light Mode
+   Inspired by: Harvard, Oxford, Squarespace, QClay, Dribbble, Claude & Astra
+   ========================================================================== */
+
+:root {
+  /* Color Tokens - Warm Ivory & Alabaster Palette */
+  --bg-primary: #fbfbf9;
+  --bg-secondary: #f6f5ee;
+  --bg-card: rgba(255, 255, 255, 0.82);
+  --bg-card-hover: rgba(255, 255, 255, 0.95);
+  --bg-glass: rgba(255, 255, 255, 0.65);
+
+  /* Borders & Silk Hairlines */
+  --border-silk: rgba(15, 23, 42, 0.07);
+  --border-hover: rgba(15, 23, 42, 0.16);
+  --border-gold: rgba(212, 175, 55, 0.35);
+
+  /* Typography Colors */
+  --text-primary: #0f172a;       /* Deep Oxford Midnight Ink */
+  --text-secondary: #475569;     /* Slate Cashmere */
+  --text-muted: #64748b;         /* Muted Graphite */
+  --text-subtle: #94a3b8;
+
+  /* Prestige Accent Colors */
+  --accent-crimson: #8b0000;     /* Harvard Crimson */
+  --accent-oxford: #002147;      /* Oxford Navy */
+  --accent-astra: #0284c7;       /* Astra Quantum Azure */
+  --accent-emerald: #059669;     /* Immunity Shield Green */
+  --accent-gold: #c59b27;        /* Sovereign Gold */
+
+  /* Shadows */
+  --shadow-sm: 0 1px 3px rgba(15, 23, 42, 0.04), 0 1px 2px rgba(15, 23, 42, 0.02);
+  --shadow-md: 0 4px 20px -2px rgba(15, 23, 42, 0.06), 0 2px 6px -1px rgba(15, 23, 42, 0.03);
+  --shadow-lg: 0 20px 40px -15px rgba(15, 23, 42, 0.08), 0 0 20px rgba(212, 175, 55, 0.05);
+
+  /* Fonts */
+  --font-editorial: 'Bodoni Moda', serif;
+  --font-tenor: 'Tenor Sans', sans-serif;
+  --font-didot: 'Cinzel', serif;
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  line-height: 1.6;
+  overflow-x: hidden;
+  background-image: 
+    radial-gradient(at 10% 20%, rgba(2, 132, 199, 0.02) 0px, transparent 50%),
+    radial-gradient(at 90% 10%, rgba(139, 0, 0, 0.02) 0px, transparent 50%),
+    radial-gradient(at 50% 80%, rgba(197, 155, 39, 0.03) 0px, transparent 60%);
+}
+
+/* Typography Utility Classes */
+.font-bodoni { font-family: var(--font-editorial); }
+.font-tenor { font-family: var(--font-tenor); }
+.font-didot { font-family: var(--font-didot); }
+.font-sans { font-family: var(--font-sans); }
+.font-mono { font-family: var(--font-mono); }
+
+/* Glassmorphism Card Style */
+.glass-card {
+  background: var(--bg-card);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid var(--border-silk);
+  border-radius: 16px;
+  box-shadow: var(--shadow-sm);
+  transition: all 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.glass-card:hover {
+  background: var(--bg-card-hover);
+  border-color: var(--border-hover);
+  box-shadow: var(--shadow-md);
+  transform: translateY(-2px);
+}
+
+.glass-card-interactive {
+  cursor: pointer;
+}
+
+.glass-card-interactive:hover {
+  border-color: var(--border-gold);
+  box-shadow: var(--shadow-lg);
+  transform: translateY(-4px);
+}
+
+/* Luxury Silk Badge */
+.badge-silk {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 12px;
+  border-radius: 9999px;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  background: rgba(15, 23, 42, 0.04);
+  border: 1px solid var(--border-silk);
+  color: var(--text-secondary);
+}
+
+.badge-crimson {
+  background: rgba(139, 0, 0, 0.06);
+  border-color: rgba(139, 0, 0, 0.2);
+  color: var(--accent-crimson);
+}
+
+.badge-astra {
+  background: rgba(2, 132, 199, 0.08);
+  border-color: rgba(2, 132, 199, 0.25);
+  color: var(--accent-astra);
+}
+
+.badge-emerald {
+  background: rgba(5, 150, 105, 0.08);
+  border-color: rgba(5, 150, 105, 0.25);
+  color: var(--accent-emerald);
+}
+
+/* Premium Buttons */
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  background: var(--text-primary);
+  color: #ffffff;
+  padding: 12px 26px;
+  border-radius: 9999px;
+  font-family: var(--font-sans);
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  border: 1px solid transparent;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  box-shadow: 0 4px 12px rgba(15, 23, 42, 0.12);
+}
+
+.btn-primary:hover {
+  background: #1e293b;
+  transform: translateY(-1px);
+  box-shadow: 0 6px 18px rgba(15, 23, 42, 0.18);
+}
+
+.btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  background: rgba(255, 255, 255, 0.8);
+  color: var(--text-primary);
+  padding: 12px 24px;
+  border-radius: 9999px;
+  font-family: var(--font-sans);
+  font-size: 13px;
+  font-weight: 600;
+  border: 1px solid var(--border-silk);
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.btn-secondary:hover {
+  background: #ffffff;
+  border-color: var(--border-hover);
+  transform: translateY(-1px);
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(15, 23, 42, 0.15);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(15, 23, 42, 0.3);
+}
+
+/* Animations */
+@keyframes floatSlow {
+  0%, 100% { transform: translateY(0px) rotate(0deg); }
+  50% { transform: translateY(-8px) rotate(0.5deg); }
+}
+
+@keyframes pulseSubtle {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.85; transform: scale(1.02); }
+}
+
+.animate-float {
+  animation: floatSlow 8s ease-in-out infinite;
+}
+
+.animate-pulse-subtle {
+  animation: pulseSubtle 4s ease-in-out infinite;
+}
+
+/* Responsive Navigation Breakpoints */
+@media (max-width: 1024px) {
+  .nav-desktop-links {
+    display: none !important;
+  }
+  .nav-mobile-toggle {
+    display: flex !important;
+  }
+}
+
+@media (max-width: 480px) {
+  .nav-desktop-actions {
+    display: none !important;
+  }
+}
+
+/* Accessibility: Respect Reduced Motion */
+@media (prefers-reduced-motion: reduce) {
+  *, ::before, ::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
